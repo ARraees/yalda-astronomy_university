@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>فال کیهانی - یلدا مبارک</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="canvas-container"></div>
+
+  <audio id="bg-music" src="music.mp3" loop></audio>
+  <button id="music-toggle" class="music-btn">🔊</button>
+
+  <div id="intro-overlay" class="overlay">
+    <div class="glass-card">
+      <img src="logo.png" alt="لوگوی انجمن نجوم دانشگاه شهید رجایی تهران" class="org-logo" />
+      <div class="org-badge">انجمن نجوم دانشگاه تربیت دبیر شهید رجائی تقدیم می‌کند</div>
+      <h1>سلام مهندس حالت چطوره</h1>
+      <p>
+        شب یلدات مبارک باشه<br />
+        امیدوارم یلدای خوبی رو کنار خانواده محترمت داشته باشی<br />
+        آماده‌ای یه فال کیهانی_یلدایی برات بگیریم؟
+      </p>
+      <button id="start-btn" class="glow-btn">بله، آماده‌ام</button>
+    </div>
+  </div>
+
+  <div id="fortune-overlay" class="overlay hidden">
+    <div class="glass-card fortune-card">
+      <div id="planet-badge" class="badge">سیاره</div>
+      <h2 id="fortune-title">عنوان فال</h2>
+
+      <div id="fortune-text">
+        <p id="fortune-poem" class="poem-text">متن شعر اینجا قرار می‌گیرد...</p>
+        <p id="fortune-interpretation" class="interpretation-text">متن تعبیر اینجا قرار می‌گیرد...</p>
+      </div>
+
+      <button id="retry-btn" class="glow-btn secondary">دوباره فال بگیرم</button>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

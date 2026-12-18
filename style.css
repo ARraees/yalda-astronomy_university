@@ -381,3 +381,29 @@ body {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: .01ms !important; }
 }
+
+/* CINEMATIC SPACE FINISH */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 50% 48%, transparent 42%, rgba(0, 2, 10, .28) 100%),
+    linear-gradient(180deg, rgba(2, 5, 16, .12), transparent 24%, transparent 72%, rgba(2, 4, 13, .24));
+}
+#canvas-container { background: radial-gradient(ellipse at 50% 48%, #10182a 0%, #050914 48%, #010208 100%); }
+#canvas-container canvas { filter: saturate(1.08) contrast(1.035); }
+.glass-card {
+  border-color: rgba(190, 211, 246, .2);
+  background: linear-gradient(150deg, rgba(13, 22, 42, .82), rgba(7, 10, 23, .88));
+  box-shadow: 0 30px 100px rgba(0,0,0,.68), 0 0 70px rgba(80,125,190,.1), inset 0 1px rgba(255,255,255,.12);
+}
+.glass-card::before { background: linear-gradient(90deg, transparent, #7e9fc9 24%, #e5c994 50%, #7e9fc9 76%, transparent); }
+.org-badge { color: #d9c69f; background: rgba(185,155,104,.08); border-color: rgba(210,185,139,.23); }
+.glass-card h1, .glass-card h2 { color: #f1e7d4; text-shadow: 0 2px 28px rgba(151,183,224,.16); }
+#fortune-text { background: rgba(3,8,20,.48); border-color: rgba(165,190,226,.16); }
+.badge { color: #e7d2a9; background: rgba(140,169,208,.1); border-color: rgba(166,194,231,.26); }
+.glow-btn { background: linear-gradient(135deg, #c5a36e, #e2c894); color: #111827; }
+.glow-btn.secondary { background: rgba(152,178,216,.1); border: 1px solid rgba(190,211,246,.2); color: #e8edf7; }
